@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "511328862498",
+    "project_id": "database-app-learn",
+    "storage_bucket": "database-app-learn.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:511328862498:android:c81e63335bde1a4a60657b",
+        "android_client_info": {
+          "package_name": "com.example.databaseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsSLNVkO3s3uWrllAl0CsFA6DHRXPbRY0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
